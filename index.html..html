@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+	<meta charset="utf-8">
+	<title>Lan Art Studio</title>
+
+	<style>
+		
+		*{
+			margin:0;
+			padding:0;
+			box-sizing:border-box;
+		}
+
+		body{
+			font-family:Arial, sans-serif;
+			background:linear-gradient(to bottom,#ffffff,#ececec);
+			color:#333;
+		}
+
+		header{
+			background:#222;
+			color:white;
+			padding:25px;
+			text-align:center;
+			box-shadow:0 4px 10px gray;
+		}
+
+		nav{
+			margin-top:15px;
+		}
+
+		nav a{
+			color:white;
+			text text-decoration:none;
+			margin:18px;
+			font-weight:bold;
+			transition:0.3s;
+			padding:8px 12px;
+			border-radius:5px;
+		}
+
+		nav a:hover{
+			background:white;
+			color:black;
+		}
+
+		.hero{
+			display:flex;
+			align-items:center;
+			justify-content:center;
+			gap:70px;
+
+			padding:80px 50px;
+
+			background:#f7f7f7;
+		}
+
+		.hero img{
+			width:3500px;
+			height:450px;
+
+			object-fit:cover;
+
+			border-radius:20px;
+
+			box-shadow:0 10px 20px rgba(0,0,0,0. 2);
+		}
+
+		.hero-text{
+			width:450px;
+		}
+
+		.hero-text h1{
+			font-size:50px;
+
+			margin-bottom:15px;
+		}
+
+		.hero-text p{
+			font-size:20px;
+
+			color:#666;
+
+			margin-bottom:25px;
+		}
+
+		.hero h1{
+			margin-top:25px;
+			font-size:40px;
+		}
+
+		.hero p{
+			margin-top:15px;
+			font-size:18px;
+		}
+
+		button{
+			margin-top:25px;
+			padding:12px 28px;
+			background:black#222;
+			color:white;
+			border:none;
+			border-radius:30px;
+			font-size:16px;
+			transition:0.3s;
+		}
+
+		button:hover{
+			background:#d4af37;
+			color:black;
+			transform:scale(1.08);
+			cursor:pointer;
+		}
+
+		.produk{
+			text-align:center;
+			padding:60px 20px;
+		}
+
+		.container-produk{
+			display:flex;
+			justify-content:center;
+			gap:30px;
+			flex-wrap:wrap;
+		}
+
+		.card{
+			width:320px;
+			background:white;
+			margin:25px auto;
+			padding:20px;
+			border-radius:12px;
+			box-shadow: 0 0 10px lightgray;
+			min-height:520px;
+			transition:0.3s;
+			overflow:hidden;
+		}
+
+		.card:hover{
+			transform:translateY(-8px);
+			box-shadow:0 10px 25px lightgray;
+		}
+
+		.card img{
+
+			width:180px;
+			height:250px;
+			object-fit:contain;
+			display:block;
+			margin:auto;
+		}
+
+		.card h3{
+			margin-top:15px;
+		}
+
+		.harga{
+			color:#c78b00;
+			font-weight:bold;
+			margin:10px;
+			font-size:20px;
+		}
+
+		footer{
+			background:#222;
+			color:white;
+			text-align:center;
+			padding:20px;
+			margin-top:40px;
+		}
+	</style>
+
+</head>
+
+<body>
+
+<header>
+	
+<h2>Lan Art Studio</h2>
+
+<nav>
+	<a href="#home">Home</a>
+	<a href="#produk">Gallery</a>
+	<a href="#produk">Commission</a>
+	<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+	<img src="portrait.jpeg.jpeg" alt="portrait drawing">
+
+<div class="hero-text">
+
+<h1>Turn Your Memories Into Art</h1>
+	<p>Handmade pencil portrait & custom eye drawing keychain.</p>
+
+	<a href="https://wa.me/6285188134642" target="_blank">
+<button>Order Now</button>
+	</a>
+
+</div>
+	
+</section>
+
+<section id="produk" class="produk">
+
+<h2>My Services</h2>
+
+<div class="container-produk">
+
+<div class="card">
+	<img src="portrait drawing.jpeg.jpeg" alt="Portrait">
+
+<h3>Portrait Drawing</h3>
+	<p>Portrait hitam putih dengan detail tinggi.</p>
+
+	<p class="harga">Mulai Rp50.000</p>
+
+<button>Pesan</button>
+
+</div>
+
+<div class="card">
+	<img src="keychain.jpeg.jpeg" alt="keychain">
+
+<h3>Eye Drawing keychain</h3>
+	<p>Custom gantungan kunci dari foto mata.</p>
+	
+	<p class="harga">Mulai Rp15.000</p>
+
+<button>Pesan</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+	<p>WhatsApp : 085188134642</p>
+	<p>Instagram : @username</p>
+	<p>Email : email@gmail.com</p>
+	
+</section>
+
+<footer>
+
+	<p>:) 2026 Lan Art Studio</p>
+
+</footer>
+
+</body>
+
+</html>
